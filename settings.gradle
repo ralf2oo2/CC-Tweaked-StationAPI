@@ -1,0 +1,35 @@
+pluginManagement {
+    repositories {
+        maven {
+            name = 'Fabric'
+            url = 'https://maven.fabricmc.net/'
+        }
+        maven {
+            name = 'Babric'
+            url = 'https://maven.glass-launcher.net/babric'
+        }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = "cc-tweaked"
+
+include 'projects:core'
+include 'projects:core-api'
+include 'projects:common'
+include 'projects:common-api'
+
+//
+//include 'nyalib-block-networks'
+//include 'nyalib-fluid'
+//include 'nyalib-item'
+//include 'nyalib-energy'
+//include 'nyalib-capability'
+//include 'nyalib-templates'
+//include 'nyalib-compat'
+//include 'nyalib-multipart'
+//include 'nyalib-block'
+//include 'nyalib-abilities'
+//include 'nyalib-entity'
+//include 'nyalib-multiblock'

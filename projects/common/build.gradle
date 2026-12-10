@@ -1,0 +1,10 @@
+import static net.modificationstation.stationapi.gradle.SubprojectHelpers.addModuleDependencies
+import static net.modificationstation.stationapi.gradle.SubprojectHelpers.getSubprojectVersion
+
+archives_base_name = "cctweaked-common"
+version = getSubprojectVersion(project, "1.0.0")
+
+addModuleDependencies(project,
+    "projects:common-api"
+)
+

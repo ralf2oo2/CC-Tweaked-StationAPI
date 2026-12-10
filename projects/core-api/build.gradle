@@ -1,0 +1,12 @@
+import static net.modificationstation.stationapi.gradle.SubprojectHelpers.addModuleDependencies
+import static net.modificationstation.stationapi.gradle.SubprojectHelpers.getSubprojectVersion
+
+archives_base_name = "cctweaked-core"
+version = getSubprojectVersion(project, "1.0.0")
+
+//loom {
+//    accessWidenerPath = file("src/main/resources/coasters-base.accesswidener")
+//}
+
+addModuleDependencies(project,
+)
